@@ -1,0 +1,10 @@
+{
+  "nombre": "kyzWheel",
+  "version": "0.7.8",
+  "code": 0,
+  "url": "https://github.com/yokyznt/apps/releases/download/kyzwheel-pc-v0.7.8/kyzWheel-PC.exe",
+  "tam": 192864698,
+  "notas": "Instalador Velopack; la app se actualiza sola con Velopack",
+  "fecha": "2026-12-06T19:05:01.224Z",
+  "args": "--silent"
+}
