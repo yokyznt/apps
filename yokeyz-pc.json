@@ -1,10 +1,10 @@
 {
   "nombre": "Yokeyz",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokeyz-pc-v1.4.2/Yokeyz-PC.exe",
-  "tam": 45119515,
-  "notas": "Evitar teclas fantasma al cambiar luces",
-  "fecha": "2026-12-06T19:20:39.426Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/yokeyz-pc-v1.4.3/Yokeyz-PC.exe",
+  "tam": 45110127,
+  "notas": "Icono nuevo",
+  "fecha": "2026-12-06T22:50:13.299Z",
   "args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
 }
