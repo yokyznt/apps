@@ -1,0 +1,10 @@
+{
+  "nombre": "Yokeyz",
+  "version": "1.4.1",
+  "code": 0,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokeyz-pc-v1.4.1/Yokeyz-PC.exe",
+  "tam": 45119223,
+  "notas": "Se actualiza solo desde GitHub",
+  "fecha": "2026-12-06T18:52:45.920Z",
+  "args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
+}
