@@ -1,9 +1,9 @@
 {
   "nombre": "Yokisfy",
-  "version": "0.8.18",
-  "code": 8018,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.18/Yokisfy.apk",
-  "tam": 21132385,
-  "notas": "Cuenta en la nube como en Spotify: con iniciar sesión una vez en cada dispositivo, los me gusta y las playlists se sincronizan solos, aunque la PC esté apagada. Letra animada letra por letra con brillo y salto. Un solo botón arriba para cambiar el fondo. La portada se arrastra y se agranda o achica a gusto (doble toque la regresa). Reproductor del celular más ordenado. La Cera sale a color. Los videos oficiales se cambian a su versión de audio, sin intro ni final del video, y la letra ya no se atrasa.",
-  "fecha": "2026-12-06T19:33:09.646Z"
+  "version": "0.8.19",
+  "code": 8019,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.19/Yokisfy.apk",
+  "tam": 21155129,
+  "notas": "Fondo Video único: se ve el video oficial de YouTube sincronizado con la canción desde que empieza; si la canción no tiene video, sale la portada. Solo videos oficiales, sin videos de letras de otros canales. La Cera sale a color. Los botones del reproductor ya no se enciman en celulares angostos ni en la barra de abajo.",
+  "fecha": "2026-12-07T00:32:50.061Z"
 }
