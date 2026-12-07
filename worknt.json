@@ -1,9 +1,9 @@
 {
   "nombre": "Worknt",
-  "version": "1.5.0",
-  "code": 10,
-  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.5.0/Worknt.apk",
-  "tam": 6816149,
-  "notas": "Buzón de ideas, cambios y bugs con respuestas",
-  "fecha": "2026-12-07T12:53:25.501Z"
+  "version": "1.6.0",
+  "code": 11,
+  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.6.0/Worknt.apk",
+  "tam": 6814464,
+  "notas": "Más segura: ya no pide permiso para instalar apps. Pantalla para actualizar",
+  "fecha": "2026-12-07T15:39:26.092Z"
 }
