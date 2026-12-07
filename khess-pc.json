@@ -1,10 +1,10 @@
 {
   "nombre": "Khess",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/khess-pc-v0.1.0/Khess-PC.zip",
-  "tam": 153462448,
-  "notas": "Primera versión",
-  "fecha": "2026-12-07T00:47:15.495Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/khess-pc-v0.2.0/Khess-PC.zip",
+  "tam": 153467498,
+  "notas": "Flechas estilo Nothing, 2 mejores jugadas, más rápido y premoves",
+  "fecha": "2026-12-07T04:20:24.114Z",
   "args": ""
 }
