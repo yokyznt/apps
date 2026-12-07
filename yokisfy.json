@@ -1,9 +1,9 @@
 {
   "nombre": "Yokisfy",
-  "version": "0.8.19",
-  "code": 8019,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.19/Yokisfy.apk",
+  "version": "0.8.20",
+  "code": 8020,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.20/Yokisfy.apk",
   "tam": 21155129,
-  "notas": "Fondo Video único: se ve el video oficial de YouTube sincronizado con la canción desde que empieza; si la canción no tiene video, sale la portada. Solo videos oficiales, sin videos de letras de otros canales. La Cera sale a color. Los botones del reproductor ya no se enciman en celulares angostos ni en la barra de abajo.",
-  "fecha": "2026-12-07T00:32:50.061Z"
+  "notas": "Desde esta versión Yokisfy es de código cerrado: © yokyznt, todos los derechos reservados. Las descargas y actualizaciones siguen saliendo de aquí.",
+  "fecha": "2026-12-07T04:19:04.239Z"
 }
