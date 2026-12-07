@@ -1,9 +1,9 @@
 {
   "nombre": "Worknt",
-  "version": "1.7.0",
-  "code": 13,
-  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.7.0/Worknt.apk",
-  "tam": 6815600,
-  "notas": "Cómo escribes: 8 ajustes con efecto real y punto de normal en el centro",
-  "fecha": "2026-12-07T15:59:50.525Z"
+  "version": "1.9.0",
+  "code": 14,
+  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.9.0/Worknt.apk",
+  "tam": 6866659,
+  "notas": "Seguridad: activación verificada por el servidor y app cifrada. Planes con vencimiento, foto del libro con IA, plantillas y portada, calibrar con foto, tachones y tinta que se gasta",
+  "fecha": "2026-12-07T18:55:34.889Z"
 }
