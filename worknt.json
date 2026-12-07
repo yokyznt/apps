@@ -1,9 +1,9 @@
 {
   "nombre": "Worknt",
-  "version": "1.6.1",
-  "code": 12,
-  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.6.1/Worknt.apk",
-  "tam": 6814483,
-  "notas": "Dibujar: solo deshacer y botones con símbolos",
-  "fecha": "2026-12-07T15:52:22.520Z"
+  "version": "1.7.0",
+  "code": 13,
+  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.7.0/Worknt.apk",
+  "tam": 6815600,
+  "notas": "Cómo escribes: 8 ajustes con efecto real y punto de normal en el centro",
+  "fecha": "2026-12-07T15:59:50.525Z"
 }
