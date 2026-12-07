@@ -1,9 +1,9 @@
 {
   "nombre": "Worknt",
-  "version": "1.4.0",
-  "code": 9,
-  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.4.0/Worknt.apk",
-  "tam": 6813133,
-  "notas": "Entrenar la letra dibujando, cambiar letras una por una, letra más limpia y datos fijos",
-  "fecha": "2026-12-07T12:06:12.472Z"
+  "version": "1.5.0",
+  "code": 10,
+  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.5.0/Worknt.apk",
+  "tam": 6816149,
+  "notas": "Buzón de ideas, cambios y bugs con respuestas",
+  "fecha": "2026-12-07T12:53:25.501Z"
 }
