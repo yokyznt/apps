@@ -1,10 +1,10 @@
 {
   "nombre": "Yokeyz",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokeyz-pc-v1.4.3/Yokeyz-PC.exe",
-  "tam": 45110127,
-  "notas": "Icono nuevo",
-  "fecha": "2026-12-06T22:50:13.299Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/yokeyz-pc-v1.4.4/Yokeyz-PC.exe",
+  "tam": 45111004,
+  "notas": "Mejoras y arreglos",
+  "fecha": "2026-12-07T01:01:19.543Z",
   "args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
 }
