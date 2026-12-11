@@ -1,9 +1,9 @@
 {
   "nombre": "Worknt",
-  "version": "1.10.1",
-  "code": 15,
-  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.10.1/Worknt.apk",
-  "tam": 6879448,
-  "notas": "Ahora Worknt se actualiza solo dentro de la app. Admin con datos de cada compañero al activar. Barras con tope en el 0",
-  "fecha": "2026-12-07T21:20:09.145Z"
+  "version": "1.11.1",
+  "code": 16,
+  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.11.1/Worknt.apk",
+  "tam": 7104286,
+  "notas": "Logo nuevo",
+  "fecha": "2026-12-11T21:31:12.853Z"
 }
