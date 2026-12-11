@@ -1,9 +1,9 @@
 {
   "nombre": "Khess",
-  "version": "0.1.0",
-  "code": 1,
-  "url": "https://github.com/yokyznt/apps/releases/download/khess-android-v0.1.0/Khess.apk",
-  "tam": 88281376,
-  "notas": "Primera versión",
-  "fecha": "2026-12-07T19:16:31.511Z"
+  "version": "0.1.1",
+  "code": 2,
+  "url": "https://github.com/yokyznt/apps/releases/download/khess-android-v0.1.1/Khess.apk",
+  "tam": 88282548,
+  "notas": "Aviso en pantalla de lo que está haciendo",
+  "fecha": "2026-12-11T22:33:54.822Z"
 }
