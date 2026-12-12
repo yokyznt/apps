@@ -1,9 +1,9 @@
 {
   "nombre": "Yokpoint",
-  "version": "1.1.1",
-  "code": 4,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokpoint-v1.1.1/Yokpoint.apk",
-  "tam": 1013860,
-  "notas": "Actualización automática: la app revisa si hay versión nueva al abrirse y la instala.",
-  "fecha": "2026-12-06T18:56:07.922Z"
+  "version": "1.2.0",
+  "code": 5,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokpoint-v1.2.0/Yokpoint.apk",
+  "tam": 1030248,
+  "notas": "Modo PRESENTAR: calibra apuntando a las 4 esquinas, lÃ¡ser, pluma, marcatexto, foco, lupa; volumen +/âˆ’ cambia diapositiva",
+  "fecha": "2026-12-12T18:03:20.219Z"
 }
