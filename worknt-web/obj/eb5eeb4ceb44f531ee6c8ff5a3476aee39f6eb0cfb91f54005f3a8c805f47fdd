@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#000000">
+<meta name="worknt-version" content="1.11.4">
+<title>Worknt</title>
+<link rel="stylesheet" href="app.css">
+<link rel="icon" href="logo.png">
+</head>
+<body>
+<div id="app"></div>
+<script>try{var n=+(localStorage.getItem('worknt-arranque')||0)+1;localStorage.setItem('worknt-arranque',String(n));if(n>=4&&localStorage.getItem('worknt-web')&&window.Capacitor){localStorage.setItem('worknt-malo',localStorage.getItem('worknt-web'));localStorage.removeItem('worknt-web');localStorage.setItem('worknt-arranque','0');var W=Capacitor.Plugins.WebView||Capacitor.registerPlugin('WebView');W.setServerAssetPath({path:'public'}).then(function(){return W.persistServerBasePath()})}}catch(e){}</script>
+<script type="module" src="app.js"></script>
+</body>
+</html>
