@@ -1,10 +1,10 @@
 {
   "nombre": "Yokpoint",
-  "version": "1.0.1",
+  "version": "1.2.0",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokpoint-pc-v1.0.1/Yokpoint-PC.zip",
-  "tam": 142903,
-  "notas": "Se actualiza solo desde GitHub",
-  "fecha": "2026-12-06T18:57:10.578Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/yokpoint-pc-v1.2.0/Yokpoint-PC.zip",
+  "tam": 168898,
+  "notas": "Modo PRESENTAR: calibra el proyector, láser, pluma, marcatexto, foco, lupa y menú para elegir la pantalla del proyector",
+  "fecha": "2026-12-12T17:56:13.501Z",
   "args": ""
 }
