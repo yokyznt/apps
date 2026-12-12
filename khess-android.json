@@ -1,9 +1,9 @@
 {
   "nombre": "Khess",
-  "version": "0.1.1",
-  "code": 2,
-  "url": "https://github.com/yokyznt/apps/releases/download/khess-android-v0.1.1/Khess.apk",
-  "tam": 88282548,
-  "notas": "Aviso en pantalla de lo que está haciendo",
-  "fecha": "2026-12-11T22:33:54.822Z"
+  "version": "0.1.2",
+  "code": 3,
+  "url": "https://github.com/yokyznt/apps/releases/download/khess-android-v0.1.2/Khess.apk",
+  "tam": 88282132,
+  "notas": "Avisa cuando la app de ajedrez bloquea la captura",
+  "fecha": "2026-12-12T02:59:40.171Z"
 }
