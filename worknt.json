@@ -1,9 +1,9 @@
 {
   "nombre": "Worknt",
-  "version": "1.11.5",
-  "code": 19,
-  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.11.5/Worknt.apk",
-  "tam": 6964806,
-  "notas": "Logo nuevo",
-  "fecha": "2026-12-12T02:29:01.006Z"
+  "version": "1.12.0",
+  "code": 20,
+  "url": "https://github.com/yokyznt/apps/releases/download/worknt-v1.12.0/Worknt.apk",
+  "tam": 6976624,
+  "notas": "Worknt 1.12.0: modo cuaderno calibrado por foto, largo por hojas, editar renglones en la hoja, barra Perfeccionar. Ahora es una app nueva: guarda tus datos en la vieja y cÃ¡rgalos aquÃ­.",
+  "fecha": "2026-12-12T23:07:51.933Z"
 }
