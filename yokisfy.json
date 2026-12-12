@@ -1,9 +1,9 @@
 {
   "nombre": "Yokisfy",
-  "version": "0.8.20",
-  "code": 8020,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.20/Yokisfy.apk",
-  "tam": 21155129,
-  "notas": "Desde esta versión Yokisfy es de código cerrado: © yokyznt, todos los derechos reservados. Las descargas y actualizaciones siguen saliendo de aquí.",
-  "fecha": "2026-12-07T04:19:04.239Z"
+  "version": "0.8.21",
+  "code": 8021,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.21/Yokisfy.apk",
+  "tam": 21202297,
+  "notas": "Búsqueda con pestañas Todo, Canciones, Artistas y Álbumes. Radio de YouTube Music con éxitos del artista intercalados y artistas favoritos primero. El volumen del video de fondo sigue al control en vivo. El video oficial descarta visualizers y videos con letra.",
+  "fecha": "2026-12-12T19:30:46.624Z"
 }
