@@ -1,9 +1,9 @@
 {
   "nombre": "Yokisfy",
-  "version": "0.8.21",
-  "code": 8021,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.21/Yokisfy.apk",
-  "tam": 21202297,
-  "notas": "Búsqueda con pestañas Todo, Canciones, Artistas y Álbumes. Radio de YouTube Music con éxitos del artista intercalados y artistas favoritos primero. El volumen del video de fondo sigue al control en vivo. El video oficial descarta visualizers y videos con letra.",
-  "fecha": "2026-12-12T19:30:46.624Z"
+  "version": "0.8.22",
+  "code": 8022,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.22/Yokisfy.apk",
+  "tam": 21202905,
+  "notas": "Cambiar de dispositivo ya no reproduce una canción distinta a la mostrada y retoma en el segundo exacto. En PC, al cerrar la ventana Yokisfy queda en segundo plano (ícono junto al reloj, con opción Salir) y arranca con Windows; al pasarle la música desde el celular se abre solo y sigue donde ibas. Ajuste de los controles del reproductor inmersivo en ventanas medianas.",
+  "fecha": "2026-12-12T23:41:51.042Z"
 }
