@@ -1,9 +1,9 @@
 {
   "nombre": "Yokpoint",
-  "version": "1.2.0",
-  "code": 5,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokpoint-v1.2.0/Yokpoint.apk",
+  "version": "1.2.1",
+  "code": 6,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokpoint-v1.2.1/Yokpoint.apk",
   "tam": 1030248,
-  "notas": "Modo PRESENTAR: calibra apuntando a las 4 esquinas, lÃ¡ser, pluma, marcatexto, foco, lupa; volumen +/âˆ’ cambia diapositiva",
-  "fecha": "2026-12-12T18:03:20.219Z"
+  "notas": "Los botones de volumen ahora dan clic: âˆ’ izquierdo (mantÃ©n para arrastrar), + derecho. Se puede apagar en Ajustes.",
+  "fecha": "2026-12-13T02:19:06.215Z"
 }
