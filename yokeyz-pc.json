@@ -1,10 +1,10 @@
 {
   "nombre": "Yokeyz",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokeyz-pc-v2.0.0/Yokeyz-PC.exe",
-  "tam": 51333569,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokeyz-pc-v2.0.1/Yokeyz-PC.exe",
+  "tam": 51335343,
   "notas": "Mejoras y arreglos",
-  "fecha": "2026-12-12T23:11:40.497Z",
+  "fecha": "2026-12-13T00:30:57.372Z",
   "args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
 }
