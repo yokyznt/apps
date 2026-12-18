@@ -1,9 +1,9 @@
 {
   "nombre": "Yokisfy",
-  "version": "0.8.23",
-  "code": 8023,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.23/Yokisfy.apk",
-  "tam": 21434073,
-  "notas": "Nuevo fondo MilkDrop en el reproductor: 245 efectos clásicos de MilkDrop que reaccionan al audio real (toca la pantalla para cambiar de efecto; cambian solos cada 25 s). Los controles del reproductor ya no se enciman en ventanas de 1400 a 1700 px de ancho, con o sin letra.",
-  "fecha": "2026-12-18T21:41:31.910Z"
+  "version": "0.8.24",
+  "code": 8024,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.24/Yokisfy.apk",
+  "tam": 21430997,
+  "notas": "El fondo Efectos ahora es solo MilkDrop. En Android, si la app está cerrada y la PC le pasa la música, el celular abre Yokisfy y sigue la canción en el mismo segundo (requiere permitir «Mostrar sobre otras apps»; si no, llega una notificación para abrirla).",
+  "fecha": "2026-12-18T23:43:27.010Z"
 }
