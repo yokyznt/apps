@@ -1,9 +1,9 @@
 {
   "nombre": "Yokisfy",
-  "version": "0.8.22",
-  "code": 8022,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.22/Yokisfy.apk",
-  "tam": 21202905,
-  "notas": "Cambiar de dispositivo ya no reproduce una canción distinta a la mostrada y retoma en el segundo exacto. En PC, al cerrar la ventana Yokisfy queda en segundo plano (ícono junto al reloj, con opción Salir) y arranca con Windows; al pasarle la música desde el celular se abre solo y sigue donde ibas. Ajuste de los controles del reproductor inmersivo en ventanas medianas.",
-  "fecha": "2026-12-12T23:41:51.042Z"
+  "version": "0.8.23",
+  "code": 8023,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.23/Yokisfy.apk",
+  "tam": 21434073,
+  "notas": "Nuevo fondo MilkDrop en el reproductor: 245 efectos clásicos de MilkDrop que reaccionan al audio real (toca la pantalla para cambiar de efecto; cambian solos cada 25 s). Los controles del reproductor ya no se enciman en ventanas de 1400 a 1700 px de ancho, con o sin letra.",
+  "fecha": "2026-12-18T21:41:31.910Z"
 }
