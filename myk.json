@@ -1,0 +1,10 @@
+{
+  "nombre": "Myk",
+  "version": "0.1.0",
+  "code": 0,
+  "url": "https://github.com/yokyznt/apps/releases/download/myk-v0.1.0/Myk-PC.exe",
+  "tam": 3357255,
+  "notas": "Primera versión: mezcla Voicemod con el audio de los programas que elijas y lo manda a un micrófono virtual.",
+  "fecha": "2026-12-19T00:43:51.205Z",
+  "args": "/S"
+}
