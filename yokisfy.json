@@ -1,9 +1,9 @@
 {
   "nombre": "Yokisfy",
-  "version": "0.8.24",
-  "code": 8024,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.24/Yokisfy.apk",
-  "tam": 21430997,
-  "notas": "El fondo Efectos ahora es solo MilkDrop. En Android, si la app está cerrada y la PC le pasa la música, el celular abre Yokisfy y sigue la canción en el mismo segundo (requiere permitir «Mostrar sobre otras apps»; si no, llega una notificación para abrirla).",
-  "fecha": "2026-12-18T23:43:27.010Z"
+  "version": "0.8.25",
+  "code": 8025,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.25/Yokisfy.apk",
+  "tam": 21436313,
+  "notas": "El fondo Video ahora usa solo el video oficial del canal del artista (ya no resubidas de otros canales). El video de fondo ya no muestra el botón de pausa, la barra ni otros controles de YouTube encima.",
+  "fecha": "2026-12-19T00:48:58.927Z"
 }
