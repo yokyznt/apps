@@ -1,10 +1,10 @@
 {
   "nombre": "Myk",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/myk-v0.1.0/Myk-PC.exe",
-  "tam": 3357255,
-  "notas": "Primera versión: mezcla Voicemod con el audio de los programas que elijas y lo manda a un micrófono virtual.",
-  "fecha": "2026-12-19T00:43:51.205Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/myk-v0.2.0/Myk-PC.exe",
+  "tam": 3355558,
+  "notas": "Ahora eliges ventanas (la activa sale primero). El botÃ³n ya no apaga tu micrÃ³fono: solo calla las ventanas. Arreglado el audio de apps como Yokisfy.",
+  "fecha": "2026-12-19T04:46:27.049Z",
   "args": "/S"
 }
