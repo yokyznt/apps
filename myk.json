@@ -1,10 +1,10 @@
 {
   "nombre": "Myk",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/myk-v0.2.1/Myk-PC.exe",
-  "tam": 3354723,
-  "notas": "Arreglado: las apps en segundo plano (como Yokisfy) ya muestran su nombre correcto.",
-  "fecha": "2026-12-19T05:04:58.719Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/myk-v0.2.2/Myk-PC.exe",
+  "tam": 3359230,
+  "notas": "Myk se vuelve a abrir solo despuÃ©s de actualizarse.",
+  "fecha": "2026-12-19T05:40:17.628Z",
   "args": "/S"
 }
