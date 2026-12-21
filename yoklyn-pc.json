@@ -1,10 +1,10 @@
 {
   "nombre": "Yoklyn",
-  "version": "3.0.4",
+  "version": "3.0.5",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/yoklyn-pc-v3.0.4/Yoklyn-PC.zip",
-  "tam": 3389560,
-  "notas": "Procesos que usan la gráfica",
-  "fecha": "2026-12-12T03:11:47.772Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/yoklyn-pc-v3.0.5/Yoklyn-PC.zip",
+  "tam": 3392195,
+  "notas": "Mejoras y arreglos",
+  "fecha": "2026-12-21T20:13:55.994Z",
   "args": ""
 }
