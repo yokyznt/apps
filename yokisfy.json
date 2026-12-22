@@ -1,9 +1,9 @@
 {
   "nombre": "Yokisfy",
-  "version": "0.8.26",
-  "code": 8026,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.26/Yokisfy.apk",
-  "tam": 21442493,
-  "notas": "Android: la app se actualiza sola al abrirla, sin bajar ni instalar otro APK encima; después de actualizar se vuelve a abrir. La reproducción ya no se detiene al acabarse la cola: antes de llegar al final se agregan canciones parecidas y siempre se puede saltar a la siguiente.",
-  "fecha": "2026-12-22T00:00:10.506Z"
+  "version": "0.8.27",
+  "code": 8027,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.27/Yokisfy.apk",
+  "tam": 21537085,
+  "notas": "Canciones prohibidas: desde el menú de cualquier canción se puede prohibir; sale de la cola, no vuelve a sonar y queda en Biblioteca > Canciones prohibidas, donde se puede permitir otra vez. Se sincroniza entre dispositivos. Las canciones que siguen ahora son del mismo artista o de artistas del mismo género, y toman en cuenta lo escuchado, los me gusta y los saltos.",
+  "fecha": "2026-12-22T03:07:07.643Z"
 }
