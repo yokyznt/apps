@@ -1,9 +1,9 @@
 {
   "nombre": "Yokisfy",
-  "version": "0.8.28",
-  "code": 8028,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.28/Yokisfy.apk",
-  "tam": 21549221,
-  "notas": "Los reproductores de Windows y Android ahora muestran Yokisfy como origen, con el título, artista y portada correctos, y sus botones controlan la app. Los videos con intro vuelven a cambiarse solos a la versión de audio, también cuando el título trae a todos los artistas o la duración no viene en la búsqueda.",
-  "fecha": "2026-12-22T09:11:11.477Z"
+  "version": "0.8.29",
+  "code": 8029,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.29/Yokisfy.apk",
+  "tam": 21549189,
+  "notas": "Las actualizaciones ahora llegan solas. En Windows la app las busca cada media hora, las descarga en segundo plano y las instala cuando no hay música, conservando la cola y la ventana. En Android se buscan al abrir la app y al volver a ella, sin interrumpir la canción.",
+  "fecha": "2026-12-22T20:04:57.991Z"
 }
