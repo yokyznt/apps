@@ -1,9 +1,9 @@
 {
   "nombre": "Yokisfy",
-  "version": "0.8.25",
-  "code": 8025,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.25/Yokisfy.apk",
-  "tam": 21436313,
-  "notas": "El fondo Video ahora usa solo el video oficial del canal del artista (ya no resubidas de otros canales). El video de fondo ya no muestra el botón de pausa, la barra ni otros controles de YouTube encima.",
-  "fecha": "2026-12-19T00:48:58.927Z"
+  "version": "0.8.26",
+  "code": 8026,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.26/Yokisfy.apk",
+  "tam": 21442493,
+  "notas": "Android: la app se actualiza sola al abrirla, sin bajar ni instalar otro APK encima; después de actualizar se vuelve a abrir. La reproducción ya no se detiene al acabarse la cola: antes de llegar al final se agregan canciones parecidas y siempre se puede saltar a la siguiente.",
+  "fecha": "2026-12-22T00:00:10.506Z"
 }
