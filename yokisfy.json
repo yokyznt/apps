@@ -1,9 +1,9 @@
 {
   "nombre": "Yokisfy",
-  "version": "0.8.27",
-  "code": 8027,
-  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.27/Yokisfy.apk",
-  "tam": 21537085,
-  "notas": "Canciones prohibidas: desde el menú de cualquier canción se puede prohibir; sale de la cola, no vuelve a sonar y queda en Biblioteca > Canciones prohibidas, donde se puede permitir otra vez. Se sincroniza entre dispositivos. Las canciones que siguen ahora son del mismo artista o de artistas del mismo género, y toman en cuenta lo escuchado, los me gusta y los saltos.",
-  "fecha": "2026-12-22T03:07:07.643Z"
+  "version": "0.8.28",
+  "code": 8028,
+  "url": "https://github.com/yokyznt/apps/releases/download/yokisfy-v0.8.28/Yokisfy.apk",
+  "tam": 21549221,
+  "notas": "Los reproductores de Windows y Android ahora muestran Yokisfy como origen, con el título, artista y portada correctos, y sus botones controlan la app. Los videos con intro vuelven a cambiarse solos a la versión de audio, también cuando el título trae a todos los artistas o la duración no viene en la búsqueda.",
+  "fecha": "2026-12-22T09:11:11.477Z"
 }
