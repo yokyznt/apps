@@ -1,0 +1,11 @@
+{
+  "version": "0.2.0",
+  "notes": "Ahora se llama Zeeky. Ve quién reportó un número, dónde está registrado un correo, los perfiles públicos de un usuario y si una foto ya estaba en internet",
+  "pub_date": "2026-12-23T03:51:55.739Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSDBTWHdtU1N0T1BXVnZjeGZWVFppSG9qQ0I1NzIvdDFwcnYxelFjNFNlMlpTRFlSdFlnRjJwdkI5ZWgvdW9SaDRaTmJldFpWMk5qNHBHSmFlcEY3WkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk3NTIwCWZpbGU6WmVla3lfMC4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCndhdGxxYi9COTFnTVUvWG5LMUNacUZvdXlLakU0Ui9CUThoeEpqZHB0emFMWXFndXdSRTY3UDZsTVd5a3pRY3QyZXp4T3JuZ0liYllpQms4SjJxbUFBPT0K",
+      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.2.0/Zeeky-PC.exe"
+    }
+  }
+}
