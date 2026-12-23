@@ -1,9 +1,9 @@
 {
   "nombre": "KNet",
-  "version": "0.3.1",
-  "code": 4,
-  "url": "https://github.com/yokyznt/apps/releases/download/knet-v0.3.1/KNet.apk",
-  "tam": 2072649,
-  "notas": "Cada aparato sale con su modelo exacto como nombre",
-  "fecha": "2026-12-23T00:33:03.556Z"
+  "version": "0.4.0",
+  "code": 5,
+  "url": "https://github.com/yokyznt/apps/releases/download/knet-v0.4.0/KNet.apk",
+  "tam": 2105561,
+  "notas": "Personas, mapa de aparatos, mapa de señal y app más sencilla",
+  "fecha": "2026-12-23T03:01:50.132Z"
 }
