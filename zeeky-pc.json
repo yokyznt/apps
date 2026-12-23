@@ -1,10 +1,10 @@
 {
   "nombre": "Zeeky",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.2.0/Zeeky-PC.exe",
-  "tam": 5052062,
-  "notas": "Ahora se llama Zeeky. Ve quién reportó un número, dónde está registrado un correo, los perfiles públicos de un usuario y si una foto ya estaba en internet",
-  "fecha": "2026-12-23T03:51:53.893Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.3.0/Zeeky-PC.exe",
+  "tam": 5128465,
+  "notas": "Ahora salen los perfiles completos con foto, nombre y datos, y solo las redes donde sí está. Instagram, Threads y Reddit ya se confirman solos. El teléfono y el correo dan el nombre del negocio registrado en el INEGI. Logo nuevo",
+  "fecha": "2026-12-23T06:48:07.724Z",
   "args": "/S"
 }
