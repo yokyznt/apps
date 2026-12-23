@@ -1,11 +1,11 @@
 {
-  "version": "0.4.2",
-  "notes": "El ojo del inicio ahora es blanco con anillo rojo, igual que el icono\nEl resumen muestra primero lo que dicen las redes principales",
-  "pub_date": "2026-12-23T22:03:30.829Z",
+  "version": "0.4.3",
+  "notes": "Al buscar un correo salen más cuentas posibles de Instagram y Facebook",
+  "pub_date": "2026-12-23T23:19:00.420Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSHpZdW5IaEI2elhldERodlJTZmhyYXNJRFZCMXdBNXdHU2locllKQTJEU1ZkRTRMNnd1STNiQm9nK1AwZ2FqdEx2dUl5OThaNnFQRGJVdjlGbmhFQUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYzMTI4CWZpbGU6WmVla3lfMC40LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4yCldnL3J4ellaSkJ1eVNtQWNRNUN3MmVyeXJyL2NxUHpOY2VFTWFiSEpMZ3pLaUxiYld3eHhjZDcwenRMWk4vdit3czl0SWllWFNQL2U2TitvYWVVeURRPT0K",
-      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.4.2/Zeeky-PC.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSCswYlFyRU53SlRZVzFuNHkyTzBEN0lxM3FvanVtSzcwZUV1ZXRyT1ZNdFZUNFd1R3BCRmxQaEdCUE9zWDh1V3lMelBDNkoyWXRZQS9uQ3VsYmYwdmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDY2NjA5CWZpbGU6WmVla3lfMC40LjNfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4zCkNrVzNiTFZ4OGdsMlgzc0FIZEZ4Q2ZDdGh1VXBJUVdmczY3MVQ5TXZoY3ZpMVdONGFsblplanNDUExkRyt3U1FlKzU5YzNlMm5JeFg5ZjgzYWVtdER3PT0K",
+      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.4.3/Zeeky-PC.exe"
     }
   }
 }
