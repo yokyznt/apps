@@ -1,9 +1,9 @@
 {
   "nombre": "Zeeky",
-  "version": "0.4.0",
-  "code": 4000,
-  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-v0.4.0/Zeeky.apk",
-  "tam": 30419536,
-  "notas": "Icono nuevo, resumen de la persona, cuentas enlazadas y perfiles ligados a correos y teléfonos",
-  "fecha": "2026-12-23T09:47:09.921Z"
+  "version": "0.4.1",
+  "code": 4001,
+  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-v0.4.1/Zeeky.apk",
+  "tam": 30382712,
+  "notas": "Icono blanco con aro rojo, ajustado al círculo",
+  "fecha": "2026-12-23T20:30:22.497Z"
 }
