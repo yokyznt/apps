@@ -1,11 +1,11 @@
 {
-  "version": "0.3.1",
-  "notes": "Instagram, Threads y las demás redes principales fallan menos: si una no contesta, se vuelve a intentar",
-  "pub_date": "2026-12-23T07:13:45.011Z",
+  "version": "0.4.0",
+  "notes": "Icono nuevo, resumen de la persona, cuentas enlazadas y perfiles ligados a correos y teléfonos",
+  "pub_date": "2026-12-23T09:47:18.439Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSDRNZlpEY08yRWxuUmo0NHY3ZTg1Q1ZBbG05U1FCaTdBbGgzNXU0cFlYTWxzSEwrL0I3UjlWbmNPVFdOZTl1bFdma2VMREY1bWlKalJuUlo0VUxnUXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA5NjIzCWZpbGU6WmVla3lfMC4zLjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4xCk5xUVBKWDNmY2VYM3lhRVRueENSaDNZT3d5aUZvNWpaVWpaV2t2eFRkTWJGTkxjQ0pHanN1cm9sWHNVUGFmZjBvNmtLbktiVHlmQ1BDcDVpeFFCcEFRPT0K",
-      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.3.1/Zeeky-PC.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSHpaWWxWMDdxd3NkT2ZldlJ1Szl6aWNYN1EyMDRjU1R5ZmN3TUtmbGdJaXljdmpzOTJTK1pHbFZXc2dTL3ZSSXNWRFpoeENqWTZvMk1Vdy85UjN6MndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE5MDM2CWZpbGU6WmVla3lfMC40LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4wClA3ZVFxV21WREFxREZBemF2b3BGMk5ETlloT2RZQTM0Mzd2WTJRWlJSSlh0QlhiUUFPUy9kZmJGMmtYTG1BZytkMW9WVDJRdWRlZkNOdVcvQVczL0JRPT0K",
+      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.4.0/Zeeky-PC.exe"
     }
   }
 }
