@@ -1,9 +1,9 @@
 {
   "nombre": "Zeeky",
-  "version": "0.3.1",
-  "code": 3001,
-  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-v0.3.1/Zeeky.apk",
-  "tam": 30270804,
-  "notas": "Instagram, Threads y las demás redes principales fallan menos: si una no contesta, se vuelve a intentar",
-  "fecha": "2026-12-23T07:13:36.180Z"
+  "version": "0.4.0",
+  "code": 4000,
+  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-v0.4.0/Zeeky.apk",
+  "tam": 30419536,
+  "notas": "Icono nuevo, resumen de la persona, cuentas enlazadas y perfiles ligados a correos y teléfonos",
+  "fecha": "2026-12-23T09:47:09.921Z"
 }
