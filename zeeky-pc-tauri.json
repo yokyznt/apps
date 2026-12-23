@@ -1,11 +1,11 @@
 {
-  "version": "0.4.1",
-  "notes": "Icono blanco con aro rojo, ajustado al círculo",
-  "pub_date": "2026-12-23T20:30:31.614Z",
+  "version": "0.4.2",
+  "notes": "El ojo del inicio ahora es blanco con anillo rojo, igual que el icono\nEl resumen muestra primero lo que dicen las redes principales",
+  "pub_date": "2026-12-23T22:03:30.829Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSDFFZ3kyZzNueGp5ZEJUNFVwdjFXbGsyeURVWkFneVhldWpCcWliT2JDbXJyeGFYYkZZcVhEc3BBUWpaVzY2ZHRaU1F3T2swOTVuNDJsV1pnelJEcGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU3MjUyCWZpbGU6WmVla3lfMC40LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4xCnNJRmk4SXFnT3F3T0p6Qk9SQU1YSjJOQmpLUWt6RUIxL1B0WE9zb0J4d25laGNpQUpabGxpcnpWTnNPNDByOG8zK0hyWkFveW9vb3lveG9idno0NkNRPT0K",
-      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.4.1/Zeeky-PC.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSHpZdW5IaEI2elhldERodlJTZmhyYXNJRFZCMXdBNXdHU2locllKQTJEU1ZkRTRMNnd1STNiQm9nK1AwZ2FqdEx2dUl5OThaNnFQRGJVdjlGbmhFQUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDYzMTI4CWZpbGU6WmVla3lfMC40LjJfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNC4yCldnL3J4ellaSkJ1eVNtQWNRNUN3MmVyeXJyL2NxUHpOY2VFTWFiSEpMZ3pLaUxiYld3eHhjZDcwenRMWk4vdit3czl0SWllWFNQL2U2TitvYWVVeURRPT0K",
+      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.4.2/Zeeky-PC.exe"
     }
   }
 }
