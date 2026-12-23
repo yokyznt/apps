@@ -1,9 +1,9 @@
 {
   "nombre": "Zeeky",
-  "version": "0.4.2",
-  "code": 4002,
-  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-v0.4.2/Zeeky.apk",
-  "tam": 30382680,
-  "notas": "El ojo del inicio ahora es blanco con anillo rojo, igual que el icono\nEl resumen muestra primero lo que dicen las redes principales",
-  "fecha": "2026-12-23T22:03:21.775Z"
+  "version": "0.4.3",
+  "code": 4003,
+  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-v0.4.3/Zeeky.apk",
+  "tam": 30382328,
+  "notas": "Al buscar un correo salen más cuentas posibles de Instagram y Facebook",
+  "fecha": "2026-12-23T23:18:41.672Z"
 }
