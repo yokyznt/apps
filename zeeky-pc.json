@@ -1,10 +1,10 @@
 {
   "nombre": "Zeeky",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.4.0/Zeeky-PC.exe",
-  "tam": 5210545,
-  "notas": "Icono nuevo, resumen de la persona, cuentas enlazadas y perfiles ligados a correos y teléfonos",
-  "fecha": "2026-12-23T09:47:16.432Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.4.1/Zeeky-PC.exe",
+  "tam": 5226507,
+  "notas": "Icono blanco con aro rojo, ajustado al círculo",
+  "fecha": "2026-12-23T20:30:29.718Z",
   "args": "/S"
 }
