@@ -1,10 +1,10 @@
 {
   "nombre": "Zeeky",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.3.0/Zeeky-PC.exe",
-  "tam": 5128465,
-  "notas": "Ahora salen los perfiles completos con foto, nombre y datos, y solo las redes donde sí está. Instagram, Threads y Reddit ya se confirman solos. El teléfono y el correo dan el nombre del negocio registrado en el INEGI. Logo nuevo",
-  "fecha": "2026-12-23T06:48:07.724Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.3.1/Zeeky-PC.exe",
+  "tam": 5135802,
+  "notas": "Instagram, Threads y las demás redes principales fallan menos: si una no contesta, se vuelve a intentar",
+  "fecha": "2026-12-23T07:13:43.160Z",
   "args": "/S"
 }
