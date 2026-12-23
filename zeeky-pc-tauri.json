@@ -1,11 +1,11 @@
 {
-  "version": "0.2.0",
-  "notes": "Ahora se llama Zeeky. Ve quién reportó un número, dónde está registrado un correo, los perfiles públicos de un usuario y si una foto ya estaba en internet",
-  "pub_date": "2026-12-23T03:51:55.739Z",
+  "version": "0.3.0",
+  "notes": "Ahora salen los perfiles completos con foto, nombre y datos, y solo las redes donde sí está. Instagram, Threads y Reddit ya se confirman solos. El teléfono y el correo dan el nombre del negocio registrado en el INEGI. Logo nuevo",
+  "pub_date": "2026-12-23T06:48:13.437Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSDBTWHdtU1N0T1BXVnZjeGZWVFppSG9qQ0I1NzIvdDFwcnYxelFjNFNlMlpTRFlSdFlnRjJwdkI5ZWgvdW9SaDRaTmJldFpWMk5qNHBHSmFlcEY3WkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTk3NTIwCWZpbGU6WmVla3lfMC4yLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4wCndhdGxxYi9COTFnTVUvWG5LMUNacUZvdXlLakU0Ui9CUThoeEpqZHB0emFMWXFndXdSRTY3UDZsTVd5a3pRY3QyZXp4T3JuZ0liYllpQms4SjJxbUFBPT0K",
-      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.2.0/Zeeky-PC.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSDVsd1djRHY3Q3BIeThCMFZpQUdtRVNKUjFMcHpwdFpSUEd3M1NNZUxlbWg0UjNkVm9TTXFRUXNaZk4wSVVlSVZJZFhQOWN1Nmk1QXhTZmFvK2dMMUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDA2MjcyCWZpbGU6WmVla3lfMC4zLjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMy4wClpCdmxBZEpsbm9IT0toenQzdmMvazBKTUs0MmhyaVN3OHpXOXVmbkQraVRUeUZpM3puYXVubVJPYTBHTzZTT1JiRmhzeVlvT1F4WVQvNGpBWEpBa0N3PT0K",
+      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.3.0/Zeeky-PC.exe"
     }
   }
 }
