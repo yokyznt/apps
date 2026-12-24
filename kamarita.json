@@ -1,9 +1,9 @@
 {
   "nombre": "Kamarita",
-  "version": "1.0.1",
-  "code": 2,
-  "url": "https://github.com/yokyznt/apps/releases/download/kamarita-v1.0.1/Kamarita.apk",
-  "tam": 39692126,
-  "notas": "Mejor calidad de imagen (menos ruido, más nitidez, H.264 High), efectos nuevos Cine, Película, Lápiz y Retro, mejor recorte del fondo y fondo propio: imagen o video desde el cel o la PC.",
-  "fecha": "2026-12-24T19:23:09.314Z"
+  "version": "1.0.2",
+  "code": 3,
+  "url": "https://github.com/yokyznt/apps/releases/download/kamarita-v1.0.2/Kamarita.apk",
+  "tam": 39692130,
+  "notas": "El fondo propio ahora se mueve también con GIF y WebP animados, y reconoce el tipo de archivo aunque tenga otra extensión.",
+  "fecha": "2026-12-24T21:16:31.295Z"
 }
