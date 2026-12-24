@@ -1,0 +1,10 @@
+{
+  "nombre": "Kamarita",
+  "version": "1.0.0",
+  "code": 0,
+  "url": "https://github.com/yokyznt/apps/releases/download/kamarita-pc-v1.0.0/Kamarita-PC.exe",
+  "tam": 46523822,
+  "notas": "Primera versión: tu celular como cámara de la PC, con efectos, fondo, zoom y hasta 4K",
+  "fecha": "2026-12-24T09:50:55.656Z",
+  "args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
+}
