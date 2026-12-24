@@ -1,10 +1,10 @@
 {
-  "nombre": "Kamarita PC",
+  "nombre": "Kamarita",
   "version": "1.0.1",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/kamarita-pc-v1.0.1/KamaritaPC-PC.exe",
+  "url": "https://github.com/yokyznt/apps/releases/download/kamarita-pc-v1.0.1/Kamarita-PC.exe",
   "tam": 46504277,
   "notas": "Mejor calidad de imagen (menos ruido, más nitidez, H.264 High), efectos nuevos Cine, Película, Lápiz y Retro, mejor recorte del fondo y fondo propio: imagen o video desde el cel o la PC.",
-  "fecha": "2026-12-24T19:23:19.845Z",
+  "fecha": "2026-12-24T19:23:41.948Z",
   "args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
 }
