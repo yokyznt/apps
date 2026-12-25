@@ -1,9 +1,9 @@
 {
   "nombre": "Kamarita",
-  "version": "1.0.2",
-  "code": 3,
-  "url": "https://github.com/yokyznt/apps/releases/download/kamarita-v1.0.2/Kamarita.apk",
-  "tam": 39692130,
-  "notas": "El fondo propio ahora se mueve también con GIF y WebP animados, y reconoce el tipo de archivo aunque tenga otra extensión.",
-  "fecha": "2026-12-24T21:16:31.295Z"
+  "version": "1.1.0",
+  "code": 4,
+  "url": "https://github.com/yokyznt/apps/releases/download/kamarita-v1.1.0/Kamarita.apk",
+  "tam": 39898142,
+  "notas": "Escenas con teclas, encuadre que te sigue, Ahora vuelvo, texto, marcos y logo, fotos y grabación, galería de fondos, micrófono del cel, dos cámaras a la vez y cuidado del calor.",
+  "fecha": "2026-12-25T18:35:43.714Z"
 }
