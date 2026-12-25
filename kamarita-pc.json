@@ -1,10 +1,10 @@
 {
   "nombre": "Kamarita",
-  "version": "1.0.2",
+  "version": "1.1.0",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/kamarita-pc-v1.0.2/Kamarita-PC.exe",
-  "tam": 46528679,
-  "notas": "El fondo propio ahora se mueve también con GIF y WebP animados, y reconoce el tipo de archivo aunque tenga otra extensión.",
-  "fecha": "2026-12-24T21:16:43.801Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/kamarita-pc-v1.1.0/Kamarita-PC.exe",
+  "tam": 46809407,
+  "notas": "Escenas con teclas, encuadre que te sigue, Ahora vuelvo, texto, marcos y logo, fotos y grabación, galería de fondos, micrófono del cel, dos cámaras a la vez y cuidado del calor.",
+  "fecha": "2026-12-25T18:36:13.838Z",
   "args": "/VERYSILENT /SUPPRESSMSGBOXES /NORESTART"
 }
