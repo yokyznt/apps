@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
-  "notes": "Botón Avisarme en todas las búsquedas y punto verde o rojo en los perfiles para saber si parecen reales",
-  "pub_date": "2026-12-26T05:52:47.613Z",
+  "version": "0.7.1",
+  "notes": "Versión de prueba. Avisos en todas las búsquedas, punto verde o rojo en los perfiles y revisión de mensajes sospechosos",
+  "pub_date": "2026-12-26T10:23:39.520Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSHpaNmV0cHdrcGtGaTJiTVNTd3pTZHlwbkR0SHFwUjBIaVVKQVROYlZuZVB4aXVpN3JrcGxGUUhUWkNrdEFXK1Zwd01GYnFhR2JZOUxpYlBzTk5kbEE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjY0MTIwCWZpbGU6WmVla3lfMC43LjBfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4wCkYyMzNLTEFaZGUyaU5Udm5PcWhPRzZ0THozdTY1a2E1SmRCK3MzT1dTQVkrWkQyNW1VRXRxSGI3ZG1KNFNYREpUdVNVYmdVMXo2M1lqOHV1a2JKMUFBPT0K",
-      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.7.0/Zeeky-PC.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSDZuQXBEYVdMYnkyREZuSUhsbFRHTmtqbG9kZ2kwTnVGTm02MWQ4VUZlY2VXRTdCNXYvVThqQUx0OFFjTzRuKzlleFVpcEZpb2oxRFlyQzBvUEVTd3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjgwNDczCWZpbGU6WmVla3lfMC43LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xCkZoaVpyZmpwc1g4UFZKUUU4VkdiMWNNSXQrMHlhTnhsbkNkOW5vY3FBemtPRlNMRTV3MXBOYm1vSm9ybnQ5dUFSZlovcjhhZitjWForRTR2cWNsSkN3PT0K",
+      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.7.1/Zeeky-PC.exe"
     }
   }
 }
