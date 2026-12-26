@@ -1,10 +1,10 @@
 {
   "nombre": "Zeeky",
-  "version": "0.7.0",
+  "version": "0.7.1",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.7.0/Zeeky-PC.exe",
-  "tam": 5556138,
-  "notas": "Botón Avisarme en todas las búsquedas y punto verde o rojo en los perfiles para saber si parecen reales",
-  "fecha": "2026-12-26T05:52:45.682Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.7.1/Zeeky-PC.exe",
+  "tam": 5559035,
+  "notas": "Versión de prueba. Avisos en todas las búsquedas, punto verde o rojo en los perfiles y revisión de mensajes sospechosos",
+  "fecha": "2026-12-26T10:23:36.641Z",
   "args": "/S"
 }
