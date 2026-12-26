@@ -1,10 +1,10 @@
 {
   "nombre": "Zeeky",
-  "version": "0.6.0",
+  "version": "0.7.0",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.6.0/Zeeky-PC.exe",
-  "tam": 5467344,
-  "notas": "Pega un SMS o enlace y te dice si parece fraude, y vigila tu usuario o correo para avisarte si aparece una cuenta nueva o una filtración",
-  "fecha": "2026-12-26T00:19:46.000Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.7.0/Zeeky-PC.exe",
+  "tam": 5556138,
+  "notas": "Botón Avisarme en todas las búsquedas y punto verde o rojo en los perfiles para saber si parecen reales",
+  "fecha": "2026-12-26T05:52:45.682Z",
   "args": "/S"
 }
