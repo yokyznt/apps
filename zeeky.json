@@ -1,9 +1,9 @@
 {
   "nombre": "Zeeky",
-  "version": "0.5.0",
-  "code": 5000,
-  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-v0.5.0/Zeeky.apk",
-  "tam": 30724348,
-  "notas": "Revisa si un perfil es de verdad, comparte enlaces y fotos a Zeeky, guarda el resultado en PDF y mira qué cuentas usan la misma foto",
-  "fecha": "2026-12-25T19:07:44.131Z"
+  "version": "0.14.0",
+  "code": 14000,
+  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-v0.14.0/Zeeky.apk",
+  "tam": 33238737,
+  "notas": "Foto y Captura ahora son una sola: sube cualquier imagen y Zeeky reconoce si es un chat o una foto. Si es un chat, te dice si parece fraude; si es una foto, busca copias y dónde se tomó. Línea del tiempo: mira desde cuándo existe cada cuenta.",
+  "fecha": "2026-12-31T10:28:01.912Z"
 }
