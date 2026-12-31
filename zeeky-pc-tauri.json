@@ -1,11 +1,11 @@
 {
-  "version": "0.7.1",
-  "notes": "Versión de prueba. Avisos en todas las búsquedas, punto verde o rojo en los perfiles y revisión de mensajes sospechosos",
-  "pub_date": "2026-12-26T10:23:39.520Z",
+  "version": "0.14.0",
+  "notes": "Foto y Captura ahora son una sola: sube cualquier imagen y Zeeky reconoce si es un chat o una foto. Si es un chat, te dice si parece fraude; si es una foto, busca copias y dónde se tomó. Línea del tiempo: mira desde cuándo existe cada cuenta.",
+  "pub_date": "2026-12-31T10:28:15.887Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSDZuQXBEYVdMYnkyREZuSUhsbFRHTmtqbG9kZ2kwTnVGTm02MWQ4VUZlY2VXRTdCNXYvVThqQUx0OFFjTzRuKzlleFVpcEZpb2oxRFlyQzBvUEVTd3c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjgwNDczCWZpbGU6WmVla3lfMC43LjFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuNy4xCkZoaVpyZmpwc1g4UFZKUUU4VkdiMWNNSXQrMHlhTnhsbkNkOW5vY3FBemtPRlNMRTV3MXBOYm1vSm9ybnQ5dUFSZlovcjhhZitjWForRTR2cWNsSkN3PT0K",
-      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.7.1/Zeeky-PC.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVReUJIV1UzdW1GSDFtS2kvSVh6VTJjVWVuYmFWalNNN0pqSWdJZGlQM21FM0trM3FraEFoN0owVnJka1BjckZQeFJjcklMbUJqckExcE80WWh2QnA3eGNrcUU2a3paL3djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgyOTk0CWZpbGU6WmVla3lfMC4xNC4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjE0LjAKNnhiZHd5N0lXZVFSQndJOVh1OUZuK3BDbHFOZnp0Sm9JUnMyMVJTV0lRbFZ1cmhmQzVGenhTaWtzTzBBWmVuVXp3WVRiaENNdXUyMEJLeUVQZnBRRGc9PQo=",
+      "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.14.0/Zeeky-PC.exe"
     }
   }
 }
