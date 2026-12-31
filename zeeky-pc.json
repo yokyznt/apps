@@ -1,10 +1,10 @@
 {
   "nombre": "Zeeky",
-  "version": "0.7.1",
+  "version": "0.14.0",
   "code": 0,
-  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.7.1/Zeeky-PC.exe",
-  "tam": 5559035,
-  "notas": "Versión de prueba. Avisos en todas las búsquedas, punto verde o rojo en los perfiles y revisión de mensajes sospechosos",
-  "fecha": "2026-12-26T10:23:36.641Z",
+  "url": "https://github.com/yokyznt/apps/releases/download/zeeky-pc-v0.14.0/Zeeky-PC.exe",
+  "tam": 7354954,
+  "notas": "Foto y Captura ahora son una sola: sube cualquier imagen y Zeeky reconoce si es un chat o una foto. Si es un chat, te dice si parece fraude; si es una foto, busca copias y dónde se tomó. Línea del tiempo: mira desde cuándo existe cada cuenta.",
+  "fecha": "2026-12-31T10:28:12.114Z",
   "args": "/S"
 }
